@@ -1,6 +1,6 @@
 <!-- Profile README v3 · "AGENT_OS" · every animation is a hand-written SVG in /assets (no JS). Cards in /assets/generated are rebuilt daily by .github/workflows/profile-stats.yml -->
 
-<a href="https://selvinpaulraj.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="Selvin PaulRaj K, AI Engineer building agentic AI and LLM apps in Chennai, India, open to AI, LLM and agentic engineer roles. An animated agent network: a planner hub sends pulses to RAG, MCP tools, memory, an LLM router and evals."></picture></a>
+<a href="https://selvinpaulraj.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="Selvin PaulRaj K, AI Engineer building agentic AI and LLM apps in Chennai, India, now AI Engineer at PlantNxt Technologies. An animated agent network: a planner hub sends pulses to RAG, MCP tools, memory, an LLM router and evals."></picture></a>
 
 <p align="center">
   <a href="https://selvinpaulraj.vercel.app"><img src="assets/badge-portfolio.svg" height="38" alt="Portfolio"></a>
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center"><b>AI Engineer building agentic AI and LLM apps.</b> I turn messy, real-world workflows into agents that are grounded, tested and safe to ship.<br>
-<sub>Open to AI / LLM / agentic engineer roles · Chennai, India · <a href="#feeds">#AIEngineerIn150Days</a></sub></p>
+<sub>AI Engineer @ PlantNxt Technologies · Chennai, India · <a href="#feeds">#AIEngineerIn150Days</a></sub></p>
 
 <p align="center">
   <a href="#whoami"><img src="https://img.shields.io/badge/01-whoami-22d3ee?style=flat-square&labelColor=0b1328" alt="01 whoami"></a>
@@ -29,7 +29,7 @@
 <a id="whoami"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-whoami-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/h-whoami-light.svg"><img src="assets/h-whoami-dark.svg" width="100%" alt="01 Whoami"></picture>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg"><img src="assets/terminal-dark.svg" width="860" alt="Terminal: whoami. AI Engineer, 1+ year shipping agentic AI and LLM apps. Now: Associate Data Analyst, AI Automation at Zinnov (Draup); M.E. CSE (AI) at Kings Engineering College. Stack: LangGraph, Google ADK, MCP, RAG, FastAPI, FAISS plus BM25, DeepEval. Learning in public with #AIEngineerIn150Days. Status: open to AI, LLM and agentic engineer roles."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg"><img src="assets/terminal-dark.svg" width="860" alt="Terminal: whoami. AI Engineer, 1.5+ years shipping agentic AI and LLM apps. Now: AI Engineer at PlantNxt Technologies; M.E. CSE (AI) at Kings Engineering College. Stack: LangGraph, Google ADK, MCP, RAG, FastAPI, FAISS plus BM25, DeepEval. Learning in public with #AIEngineerIn150Days. Status: building production AI agents at PlantNxt."></picture></p>
 
 <details>
 <summary><b>🎓 Education, certifications and awards</b> <sub>(click to expand)</sub></summary>
@@ -53,8 +53,9 @@
 <a id="work"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/h-work-light.svg"><img src="assets/h-work-dark.svg" width="100%" alt="03 What I build"></picture>
 
-**At Zinnov (Draup)** · Associate Data Analyst, AI Automation · Sep 2025 to now (Tech Intern, Jun to Sep 2025)
+**Now at PlantNxt Technologies** · AI Engineer · Dec 2026 to now · building production AI and agentic systems.
 
+**Previously at Zinnov (Draup)** · Associate Data Analyst, AI Automation · Sep 2025 to Nov 2026 (Tech Intern, Jun to Sep 2025)
 | | Agent | Impact |
 |:-:|---|---|
 | 🕸️ | **LangGraph multi-agent system** that turns plain-English data requests into validated queries and Excel reports | analyst turnaround from **hours to under a minute** |
@@ -198,9 +199,9 @@
 <a id="connect"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-connect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/h-connect-light.svg"><img src="assets/h-connect-dark.svg" width="100%" alt="09 Ask my agent"></picture>
 
-<a href="https://selvinpaulraj.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ask-agent-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ask-agent-light.svg"><img src="assets/ask-agent-dark.svg" width="100%" alt="Animated chat. A visitor asks: Can Selvin build AI agents for my team? The agent replies: Yes. He ships LangGraph and MCP agents with RAG, tools, memory and evals, and he is open to AI, LLM and agentic engineer roles. Button: open portfolio."></picture></a>
+<a href="https://selvinpaulraj.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ask-agent-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ask-agent-light.svg"><img src="assets/ask-agent-dark.svg" width="100%" alt="Animated chat. A visitor asks: Can Selvin build AI agents for my team? The agent replies: Yes. He ships LangGraph and MCP agents with RAG, tools, memory and evals, and he works as an AI Engineer at PlantNxt Technologies. Button: open portfolio."></picture></a>
 
-<p align="center">Building agents, RAG systems or MCP tools, or hiring for an AI / LLM / agentic engineer role? Let's talk.</p>
+<p align="center">Building agents, RAG systems or MCP tools? Let's talk.</p>
 
 <p align="center">
   <a href="https://selvinpaulraj.vercel.app"><img src="assets/badge-portfolio.svg" height="38" alt="Portfolio"></a>
