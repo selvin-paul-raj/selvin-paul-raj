@@ -107,7 +107,7 @@ def hero(t):
     caret = ""
 
     name = "Selvin PaulRaj K"
-    chips = [("● OPEN TO AI / LLM / AGENTIC ROLES", p["green"]), ("CHENNAI, IN", p["cyan"]), ("1+ YR SHIPPING AGENTS", p["violet"])]
+    chips = [("● AI ENGINEER @ PLANTNXT", p["green"]), ("CHENNAI, IN", p["cyan"]), ("1.5+ YRS SHIPPING AGENTS", p["violet"])]
     cx, chip_svg = 60, []
     for i, (c, col) in enumerate(chips):
         w = tw(c, 11) + len(c) * 0.5 + 22
@@ -116,7 +116,7 @@ def hero(t):
         cx += w + 10
 
     return svg_open(W, H, "Selvin PaulRaj K, AI Engineer",
-                    "Animated AGENT_OS banner: Selvin PaulRaj K, AI Engineer building agentic AI and LLM apps in Chennai, India, open to AI, LLM and agentic engineer roles. "
+                    "Animated AGENT_OS banner: Selvin PaulRaj K, AI Engineer building agentic AI and LLM apps in Chennai, India, now AI Engineer at PlantNxt Technologies. "
                     "On the right a glowing agent network: a planner hub sends pulses to RAG, MCP tools, memory, an LLM router and evals.", True) + f'''
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{p["bg0"]}"/><stop offset="1" stop-color="{p["bg1"]}"/></linearGradient>
@@ -193,14 +193,14 @@ TERM = [
     ("cmd", "whoami"),
     ("out", "AI Engineer · 1+ yr shipping agentic AI & LLM apps"),
     ("cmd", "cat now.txt"),
-    ("out", "Associate Data Analyst, AI Automation @ Zinnov (Draup)"),
+    ("out", "AI Engineer @ PlantNxt Technologies"),
     ("out", "M.E. CSE (AI) @ Kings Engineering College"),
     ("cmd", "ls ~/stack"),
     ("out", "langgraph  google-adk  mcp  rag  fastapi  faiss+bm25  deepeval"),
     ("cmd", "./learn --in-public"),
     ("out", "#AIEngineerIn150Days → blog · LinkedIn · YouTube Shorts"),
     ("cmd", "echo $STATUS"),
-    ("ok", "✔ open to AI / LLM / agentic engineer roles · Chennai, India"),
+    ("ok", "✔ building production AI agents @ PlantNxt · Chennai, India"),
 ]
 
 
@@ -248,9 +248,9 @@ def terminal(t):
     body.append(f'<g opacity="0"><animate attributeName="opacity" values="{ov}" keyTimes="{okt}" calcMode="discrete" dur="{cyc}s" repeatCount="indefinite"/>'
                 f'<rect x="{cx:.0f}" y="{last_y - 13}" width="8" height="16" fill="{p["cyan"]}" class="bl"/></g>')
     return svg_open(W, H, "Terminal: whoami",
-                    "A terminal types: whoami, AI Engineer with 1+ year shipping agentic AI and LLM apps. Now: Associate Data Analyst, AI Automation at Zinnov (Draup); "
+                    "A terminal types: whoami, AI Engineer with 1.5+ years shipping agentic AI and LLM apps. Now: AI Engineer at PlantNxt Technologies; "
                     "M.E. CSE (AI) at Kings Engineering College. Stack: LangGraph, Google ADK, MCP, RAG, FastAPI, FAISS plus BM25, DeepEval. "
-                    "Learning in public with #AIEngineerIn150Days. Status: open to AI, LLM and agentic engineer roles, Chennai, India.") + f'''
+                    "Learning in public with #AIEngineerIn150Days. Status: building production AI agents at PlantNxt, Chennai, India.") + f'''
 <defs>{"".join(clips)}
 <linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="{p["cyan"]}"/><stop offset=".5" stop-color="{p["violet"]}"/><stop offset="1" stop-color="{p["pink"]}"/></linearGradient>
 <pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="{p["text"]}" opacity=".035"/></pattern></defs>
@@ -395,7 +395,7 @@ def ask_agent(t):
     cyc = 15.0
     q = "Hey! Can Selvin build AI agents for my team?"
     a1 = "Yes. He ships LangGraph + MCP agents with RAG, tools, memory"
-    a2 = "and evals, and he's open to AI / LLM / agentic engineer roles."
+    a2 = "and evals, and he's an AI Engineer at PlantNxt Technologies."
     fs, cw = 14, 14 * 0.602
     qw = tw(q, fs) + 36
     ukt, uv = window(0.5, 14.2, cyc, 0.25)
@@ -408,7 +408,7 @@ def ask_agent(t):
     bw = max(tw(a1, fs), tw(a2, fs)) + 40
     return svg_open(W, H, "Ask my agent",
                     "Animated chat. A visitor asks: Can Selvin build AI agents for my team? The agent replies: Yes. He ships LangGraph and MCP agents with RAG, tools, memory and evals, "
-                    "and he's open to AI, LLM and agentic engineer roles. Then a button: open portfolio, selvinpaulraj.vercel.app.") + f'''
+                    "and he's an AI Engineer at PlantNxt Technologies. Then a button: open portfolio, selvinpaulraj.vercel.app.") + f'''
 <defs><clipPath id="a1"><rect x="56" y="162" height="26" width="0"><animate attributeName="width" values="{v1}" keyTimes="{k1}" calcMode="discrete" dur="{cyc}s" repeatCount="indefinite"/></rect></clipPath>
 <clipPath id="a2"><rect x="56" y="190" height="26" width="0"><animate attributeName="width" values="{v2}" keyTimes="{k2}" calcMode="discrete" dur="{cyc}s" repeatCount="indefinite"/></rect></clipPath>
 <linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="{p["cyan"]}"/><stop offset=".5" stop-color="{p["violet"]}"/><stop offset="1" stop-color="{p["pink"]}"/></linearGradient>
